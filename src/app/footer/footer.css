@@ -1,0 +1,21 @@
+*{
+  background-color: #2C3E50;
+}
+footer h5 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+footer .btn-social {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  font-size: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+footer i {
+  color: white;
+}

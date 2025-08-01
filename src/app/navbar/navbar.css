@@ -1,0 +1,27 @@
+.navbar-nav .nav-link.active {
+  font-weight: bold;
+  
+}
+
+.nav-link {
+  color: #FFFFFF !important;
+  font-size: 1rem;
+}
+
+.nav-link.active {
+  color: #18BC9C !important;
+  border-bottom: 2px solid #18BC9C;
+  padding-bottom: 2px;
+}
+
+.navbar {
+  min-height: 80px !important;
+}
+
+.navbar-brand {
+  color: #FFFFFF !important;
+}
+
+.navbar-toggler {
+  border-color: #FFFFFF !important;
+}

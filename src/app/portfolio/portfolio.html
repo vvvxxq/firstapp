@@ -1,0 +1,38 @@
+<section class="portfolio-section py-5">
+  <div class="container text-center">
+    <h2 class="text-uppercase mb-4">Portfolio Component</h2>
+
+    <div class="divider-custom d-flex justify-content-center align-items-center mb-4">
+      <div class="divider-line bg-dark"></div>
+      <div class="divider-icon mx-3"><i class="fas fa-star"></i></div>
+      <div class="divider-line bg-dark"></div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-4 mb-4" *ngFor="let img of portfolioImages">
+        <div class="portfolio-item position-relative" (click)="openModal(img)">
+          <img [src]="img" class="img-fluid rounded" />
+          <div class="overlay d-flex justify-content-center align-items-center">
+            <i class="fas fa-plus fa-2x text-white"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div
+    class="modal fade"
+    tabindex="-1"
+    id="imageModal"
+    [class.show]="showModal"
+    [style.display]="showModal ? 'block' : 'none'"
+    (click)="closeModal()"
+  >
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <img [src]="selectedImage" class="img-fluid rounded" />
+      </div>
+    </div>
+  </div>
+</section>
